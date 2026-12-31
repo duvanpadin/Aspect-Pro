@@ -4,7 +4,9 @@ The public website for Aspect Pro. The landing page is in `index.html`. The Stor
 
 ## GitHub Pages
 
-Publish the root of the `gh-pages` branch. The files are ready to serve without a build step. To publish changes made on `main`, fast-forward `gh-pages` to the tested commit.
+In [Pages settings](https://github.com/duvanpadin/Aspect-Pro/settings/pages), choose **Deploy from a branch**, select **gh-pages** and **/ (root)**, then click **Save**. The files are ready to serve without a build step.
+
+After the deployment finishes, open [Aspect Pro](https://duvanpadin.github.io/Aspect-Pro/) in a private browser window to verify public access. To publish later changes made on `main`, fast-forward `gh-pages` to the tested commit.
 
 ## Preview
 
